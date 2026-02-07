@@ -1,0 +1,349 @@
+body,
+html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+}
+
+header {
+  background-color: rgb(253, 248, 247);
+}
+
+main {
+  background-color: rgb(253, 248, 247);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  width: 100%;
+}
+
+// ul {
+//   display: flex;
+//   justify-content: flex-end;
+// }
+
+a {
+  margin-right: 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-family: "Open Sans", sans-serif;
+  color: rgb(21, 41, 95);
+  list-style: none;
+  text-decoration: none;
+}
+
+.infa-block {
+  display: flex;
+  align-items: center;
+  padding-bottom: 0px;
+  height: 482.469px;
+  min-height: 482.469px;
+  // padding-top: 40px;
+  overflow-y: hidden;
+  font-family: MuseoSansCyrl, sans-serif;
+  margin: 0 50px;
+  
+}
+
+.infa-text {
+  width: 50%;
+}
+
+// .avatar {
+//   width: 500px;
+//   height: 500px;
+//   max-width: 100%;
+//   margin: 0 auto 32px;
+// }
+
+.appeal {
+  margin-bottom: 16px;
+  font-size: 24px;
+  font-family: MuseoSansCyrl, sans-serif;
+  text-align: left;
+  color: rgb(253, 110, 10);
+  font-weight: 900;
+}
+
+.name {
+  font-size: 48px;
+  margin-bottom: 8px;
+  font-family: MuseoSansCyrl, sans-serif;
+  text-align: left;
+  color: rgb(21, 41, 95);
+  font-weight: 900;
+}
+
+.marketing-expert {
+  font-size: 18px;
+  margin-bottom: 32px;
+  font-family: MuseoSansCyrl, sans-serif;
+  text-align: left;
+  color: rgb(21, 41, 95);
+  font-weight: 600;
+}
+
+.basic-info {
+  margin-bottom: 40px;
+  font-family: MuseoSansCyrl, sans-serif;
+  text-align: left;
+  color: rgb(111, 107, 128);
+  line-height: 1.5;
+  margin-right: 20px;
+}
+
+.icon-spk {
+  width: auto;
+  height: 50px;
+  padding: 16px 0 0 16px;
+}
+
+.header-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.my-work-img {
+  width: 350px;
+  height: 350px;
+  padding: 15px;
+}
+
+.portfolio {
+  text-align: center;
+}
+
+.text-portfolio {
+  color: rgb(253, 110, 10);
+}
+
+.my-work {
+  color: rgb(21, 41, 95);
+  font-weight: 900;
+}
+
+.contacts {
+  color: rgb(21, 41, 95);
+  font-size: 42px;
+  position: relative;
+  margin: 0 0 34px;
+}
+
+.footer {
+    display: flex;
+    width: 100%;
+    align-items: flex-start;
+    gap: 40px;
+    max-width: 1200px; 
+    margin: 0 auto;
+    width: 100%;
+}
+
+.text-p {
+    font-size: 18px;
+    font-weight: 300;
+    display: block;
+    max-width: 600px;
+    color: #4d4d4d;
+}
+
+.infa-contacts {
+    margin-left: 40px;
+}
+
+.footer-1 {
+    text-align: center;
+    font-family: "Open Sans", sans-serif;
+    background-color: rgb(253, 248, 247);
+    padding: 35px 0 35px  0;
+}
+
+.footer-p{
+    font-family: "Open Sans", sans-serif;
+    color: rgb(21, 41, 95);
+    margin: 0;
+    padding: 0;
+    
+}
+
+.nav{
+  padding: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+// $primary-blue: #15295f;   // Темно-синий "стальной"
+// $accent-orange: #fd6e0a; // Корпоративный оранжевый
+// $text-gray: #4a4a4a;
+// $light-bg: #f9f9f9;
+// $border-color: rgba(21, 41, 95, 0.1);
+
+// body {
+//   font-family: 'Montserrat', 'Segoe UI', sans-serif; // Более деловой шрифт
+//   color: $primary-blue;
+//   background-color: #fff;
+// }
+
+// // 2. Шапка и Навигация
+// header {
+//   background: #fff;
+//   border-bottom: 1px solid $border-color;
+//   position: sticky;
+//   top: 0;
+//   z-index: 1000;
+
+//   .header-info {
+//     padding: 15px 0;
+    
+//     nav {
+//       padding: 0;
+//       a {
+//         margin: 0 15px;
+//         font-size: 13px;
+//         letter-spacing: 1px;
+//         transition: color 0.3s;
+//         position: relative;
+        
+//         &:after { // Линия при наведении
+//           content: '';
+//           position: absolute;
+//           width: 0;
+//           height: 2px;
+//           bottom: -5px;
+//           left: 0;
+//           background-color: $accent-orange;
+//           transition: width 0.3s;
+//         }
+
+//         &:hover {
+//           color: $accent-orange;
+//           &:after { width: 100%; }
+//         }
+//       }
+//     }
+//   }
+// }
+
+// // 3. Главный блок (Hero Section)
+// .infa-block {
+//   height: 80vh; // Больше высоты для эффекта
+//   margin: 0;
+//   gap: 50px;
+
+//   .infa-text {
+//     .name {
+//       font-size: 72px;
+//       letter-spacing: -2px;
+//       margin-bottom: 10px;
+//       border-left: 8px solid $accent-orange; // Акцентная полоса
+//       padding-left: 20px;
+//     }
+
+//     .marketing-expert {
+//       text-transform: uppercase;
+//       color: $accent-orange;
+//       font-weight: 700;
+//       letter-spacing: 2px;
+//     }
+
+//     .basic-info {
+//       font-size: 18px;
+//       line-height: 1.8;
+//       color: #555;
+//     }
+
+//     button {
+//       background: $primary-blue;
+//       color: white;
+//       border: none;
+//       padding: 15px 40px;
+//       font-weight: 700;
+//       text-transform: uppercase;
+//       cursor: pointer;
+//       transition: all 0.3s;
+//       box-shadow: 0 4px 15px rgba(21, 41, 95, 0.2);
+
+//       &:hover {
+//         background: $accent-orange;
+//         transform: translateY(-2px);
+//       }
+//     }
+//   }
+
+//   .avatar {
+//     width: 100%;
+//     border-radius: 4px; // Строгие формы
+//     box-shadow: 20px 20px 0px $primary-blue; // Промышленный декор
+//     filter: grayscale(20%); // Легкий налет истории
+//   }
+// }
+
+// // 4. Портфолио (Экспонаты)
+// .portfolio {
+//   padding: 80px 0;
+//   background: $light-bg;
+
+//   .text-portfolio {
+//     text-transform: uppercase;
+//     letter-spacing: 5px;
+//     font-size: 14px;
+//   }
+
+//   .my-work {
+//     font-size: 36px;
+//     margin-bottom: 50px;
+//   }
+
+//   .my-work-img {
+//     width: 32%;
+//     height: 300px;
+//     object-fit: cover;
+//     padding: 0;
+//     margin: 5px;
+//     filter: brightness(0.9);
+//     transition: 0.5s;
+//     border: 1px solid transparent;
+
+//     &:hover {
+//       filter: brightness(1.1);
+//       transform: scale(1.02);
+//       border-color: $accent-orange;
+//     }
+//   }
+// }
+
+// // 5. Футер
+// footer {
+//   background: $primary-blue;
+//   color: #fff;
+//   padding-top: 60px;
+
+//   .contacts, .text-p {
+//     color: #fff;
+//   }
+
+//   .map {
+//     border: 5px solid rgba(255,255,255, 0.1);
+//     border-radius: 8px;
+//     iframe { filter: invert(90%) hue-rotate(180deg); } // Темная карта
+//   }
+
+//   .footer-1 {
+//     background: darken($primary-blue, 5%);
+//     .footer-p { color: rgba(255,255,255, 0.5); }
+//   }
+// }

@@ -1,0 +1,72 @@
+<div class="chat-floating-btn" (click)="toggleChat()">
+  <div class="chat-icon">
+    💬
+    <span class="unread-badge" *ngIf="hasUnread()">!</span>
+  </div>
+</div>
+
+<div class="chat-modal" [class.open]="isOpen()">
+  <div class="chat-container">
+    <div class="chat-header">
+      <div class="header-left">
+        <div class="bot-avatar">🤖</div>
+        <div>
+          <h3>Чат с ботом музея</h3>
+          <p class="bot-status">Онлайн • Отвечает мгновенно</p>
+        </div>
+      </div>
+      <div class="header-right">
+        <button class="btn-icon" (click)="clearChat()" title="Очистить историю">
+          🗑
+        </button>
+        <button class="btn-icon" (click)="toggleChat()" title="Закрыть">
+          ✕
+        </button>
+      </div>
+    </div>
+
+    <!-- Контейнер сообщений -->
+    <div class="messages-container" #messageContainer>
+      <div *ngFor="let message of messages()" [class]="'message ' + message.sender">
+        <div class="message-content">
+          {{ message.text }}
+        </div>
+        <div class="message-time">
+          {{ message.timestamp | date:'HH:mm' }}
+          <span *ngIf="message.sender === 'user'">
+            {{ message.isRead ? '✓✓' : '✓' }}
+          </span>
+        </div>
+      </div>
+
+      <div class="typing-indicator" *ngIf="isLoading()">
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <span>Бот печатает...</span>
+      </div>
+
+      <div class="suggestions" *ngIf="messages().length === 0">
+        <p>Можете спросить:</p>
+        <div class="suggestion-buttons">
+          <button *ngFor="let question of botGreetings" class="suggestion-btn"
+            (click)="messageText = question; sendMessage()">
+            {{ question }}
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="input-container">
+      <textarea [(ngModel)]="messageText" (keydown)="onKeyPress($event)" placeholder="Введите ваш вопрос..." rows="1">
+        </textarea>
+      <button class="send-btn" (click)="sendMessage()" [disabled]="!messageText.trim()">
+        📤
+      </button>
+    </div>
+
+    <div class="chat-footer">
+      <small>Чат работает в тестовом режиме • Ответ может занять несколько секунд</small>
+    </div>
+  </div>
+</div>

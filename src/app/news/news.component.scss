@@ -1,0 +1,78 @@
+.h3 {
+    text-align: center;
+}
+
+.title {
+    // font-size: 48px;
+    margin-bottom: 8px;
+    font-family: MuseoSansCyrl, sans-serif;
+    text-align: left;
+    color: rgb(21, 41, 95);
+    font-weight: 900;
+  }
+  
+  img{
+    width: 700px;
+    height: 500px;
+    max-width: 100%;
+    // margin: 0 auto 32px;
+  }
+  
+  body,
+  html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+  }
+  
+  header {
+    background-color: rgb(253, 248, 247);
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    width: 100%;
+  }
+  
+  a {
+    margin-right: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-family: "Open Sans", sans-serif;
+    color: rgb(21, 41, 95);
+    list-style: none;
+    text-decoration: none;
+  }
+  
+  .icon-spk {
+    width: auto;
+    height: 50px;
+    padding: 16px 0 0 16px;
+  }
+  
+  .header-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .infa-block {
+    padding-bottom: 0px;
+    height: 482.469px;
+    min-height: 482.469px;
+    padding-top: 40px;
+    font-family: MuseoSansCyrl, sans-serif;
+    margin: 0 auto;
+    max-width: 1200px;
+    // text-align: center;
+  }
+
+.nav{
+  padding: 30px;
+}
+  
+  
+  

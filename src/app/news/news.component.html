@@ -1,0 +1,47 @@
+<body>
+  <header>
+    <div class="container">
+      <div class="header-info">
+        <div class="infa-img">
+          <!-- <img class="icon-spk" src="assets/img/icon-spk.png" alt="ss" /> -->
+        </div>
+        <nav class="nav">
+          <a routerLink="/">Главная</a>
+          <a routerLink="/college">Проекты</a>
+          <a routerLink="/applicant">Производство</a>
+          <a routerLink="/students">Компания</a>
+          <a routerLink="/teachers">История завода</a>
+          <a routerLink="/news">Образование</a>
+          <a routerLink="/contacts">Контакты</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="infa-block">
+      <h1 class="title">Новости</h1>
+
+      <input [formControl]="searchControl" type="text" />
+
+      <h3>В избранном: {{ count$ | async }} товаров</h3>
+
+      <button (click)="addRandom()">Добавить случайный</button>
+
+      <button [disabled]="loading$ | async" (click)="clearAll()">
+        @if (loading$ | async) {
+        <span>Удаление...</span>
+        } @else {
+        <span>Очистить всё</span>
+        }
+      </button>
+
+      @if (!(loading$ | async)) { @if (favorites$ | async; as favorites) {
+      <ul>
+        @for (id of favorites; track id) {
+        <li>Товар #{{ id }}</li>
+        }
+      </ul>
+      } }
+    </div>
+  </main>
+</body>

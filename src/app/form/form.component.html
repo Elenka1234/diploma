@@ -1,0 +1,103 @@
+<div class="modal-overlay" *ngIf="isOpen" (click)="close()">
+  <div class="modal-content" (click)="$event.stopPropagation()">
+    <button class="close-btn" (click)="close()">×</button>
+
+    <div class="bg-decoration">
+      <div class="circle"></div>
+      <div class="circle"></div>
+    </div>
+
+    <div class="form-container">
+      <div class="form-header">
+        <h3>Хочешь стать сотрудником музея?</h3>
+      </div>
+
+      <form [formGroup]="form" (ngSubmit)="onSubmit()">
+        <div class="form-group">
+          <p>Имя:</p>
+          <input
+            type="text"
+            formControlName="username"
+            placeholder="Введите имя"
+          />
+        </div>
+
+        <div class="form-group">
+          <p>Фамилия:</p>
+          <input
+            type="text"
+            formControlName="surname"
+            placeholder="Введите фамилию"
+          />
+        </div>
+
+        <div class="form-group">
+          <p>Email:</p>
+          <input
+            type="email"
+            formControlName="email"
+            placeholder="example@mail.com"
+          />
+        </div>
+
+        <div class="form-group">
+          <p>Должность:</p>
+          <input
+            type="text"
+            formControlName="position"
+            placeholder="Ваша должность"
+          />
+        </div>
+
+        <div class="form-group">
+          <p>Сфера интересов:</p>
+          <input
+            type="text"
+            formControlName="interesting"
+            placeholder="Ваши интересы"
+          />
+        </div>
+
+        <div class="form-group">
+          <p>Контакты:</p>
+          <input
+            type="tel"
+            formControlName="contacts"
+            placeholder="Телефон или другой контакт"
+          />
+        </div>
+
+        <div class="help-section">
+          <p>Чем вы готовы помочь музею?</p>
+          <div class="checkbox-group">
+            <label class="checkbox-item">
+              <input type="checkbox" formControlName="consulting" />
+              <span>Консультации</span>
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" formControlName="volunteering" />
+              <span>Волонтерство</span>
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" formControlName="technicalHelp" />
+              <span>Техническая помощь</span>
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" formControlName="infoSupport" />
+              <span>Информационная поддержка</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="form-buttons">
+          <button type="submit" [disabled]="form.invalid">Отправить</button>
+        </div>
+
+        <div class="form-buttons">
+          <button type="submit" [disabled]="form.invalid">Черновик</button>
+          <button type="button" (click)="close()">Отмена</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,61 @@
+<body>
+  <header>
+    <div class="container">
+      <div class="header-info">
+        <div class="infa-img">
+          <!-- <img class="icon-spk" src="assets/img/icon-spk.png" alt="ss" /> -->
+        </div>
+        <nav class="nav">
+          <a routerLink="/">Главная</a>
+          <a routerLink="/college">Проекты</a>
+          <a routerLink="/applicant">Производство</a>
+          <a routerLink="/students">Компания</a>
+          <a routerLink="/teachers">История завода</a>
+          <a routerLink="/news">Образование</a>
+          <a routerLink="/contacts">Контакты</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+</body>
+
+<form [formGroup]="form" (ngSubmit)="onSubmit()">
+  <div class="typik">
+    <div>
+      <p>Name:</p>
+      <input class="input name" type="name" formControlName="username" />
+    </div>
+    <div>
+      <p>Email:</p>
+      <input class="input email" type="email" formControlName="email" />
+    </div>
+    <div>
+      <p>Password:</p>
+      <input
+        class="input password"
+        type="password"
+        formControlName="password"
+      />
+    </div>
+  </div>
+
+<button type="submit">save</button>
+
+
+<div formArrayName="skills"><p>НАВЫКИ:</p>
+@for (skillControl of skills.controls; track $index; let i = $index) {
+
+<div>
+  {{i + 1}}. 
+  <input [formControlName]="i" placeholder="Введите навык">
+  <button (click)="removeSkill(i)">Удалить</button>
+</div>
+}
+</div>
+
+
+<button (click)="addSkill()">Добaвить навык</button>
+
+<div *ngIf="email!.invalid && email!.touched">email обязателен.</div>
+</form>
+
